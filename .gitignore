@@ -1,0 +1,5 @@
+# Fichiers système macOS
+.DS_Store
+
+# Configuration de l'IDE (PyCharm / IntelliJ)
+.idea/
